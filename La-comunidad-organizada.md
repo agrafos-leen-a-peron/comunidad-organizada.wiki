@@ -1,6 +1,8 @@
 En 1947 la Universidad Nacional de Cuyo convoca al Primer Congreso Nacional de Filosofia a realizarse en Mendoza en 1949.
 Peron, que tenia un [[interes notable en la filosofia|Peron-y-la-filosofia]], decreto la nacionalizacion de ese Congreso, dejando asi plasmado su deseo de integrar a la filosofia en su vision politica.
 
+David Astrada busca obtener mas tiempo y logra posponer 1 año la fecha prevista para la realizacion del Congreso[^1].
+
 Durante la sesion de clausura del Congreso Peron pronuncio [un discurso](https://www.youtube.com/watch?v=gf0BrjyT4Dg) cuyo texto fue publicado luego en forma de [libro con el titulo "La comunidad organizada"](https://web.archive.org/web/20190709150949/http://jdperon.gov.ar/institucional/cuadernos/Cuadernillo6.pdf) que desarrollamos en esta wiki reformulandolo en un lenguage llano y simple.
 
 ![](/1949-04-09-Mendoza-Primer-Congreso-Nacional-de-Filosofia.jpg)
@@ -20,3 +22,5 @@ Durante la sesion de clausura del Congreso Peron pronuncio [un discurso](https:/
 * [[Superacion de la lucha de clases por la colaboracion social y la dignificacion humana]]
 * [[Revision de las jerarquias]]
 * [[Espiritu y materia dos polos de la filosofia]]
+
+[^1]: Segun comenta Daniel Berisso en [su ensayo publicado en la pagina de la Revista Movimiento] (https://web.archive.org/web/20230925154044/https://revistamovimiento.com/ensayo/comunidad-organizada-el-secreto-encanto-de-la-sintesis/) tomando como referencia al libro [Carlos Astrada. La filosofia Argentina](https://philpapers.org/rec/DAVCAL) de Guillermo David.
