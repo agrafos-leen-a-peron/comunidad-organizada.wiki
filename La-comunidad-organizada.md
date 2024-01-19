@@ -3,6 +3,8 @@ Peron, que tenia un [[interes notable en la filosofia|Peron-y-la-filosofia]], de
 
 Durante la sesion de clausura del Congreso Peron pronuncio [un discurso](https://www.youtube.com/watch?v=gf0BrjyT4Dg) cuyo texto fue publicado luego en forma de [libro con el titulo "La comunidad organizada"](https://web.archive.org/web/20190709150949/http://jdperon.gov.ar/institucional/cuadernos/Cuadernillo6.pdf) que desarrollamos en esta wiki reformulandolo en un lenguage llano y simple.
 
+![](1949-04-09-Mendoza-Primer-Congreso-Nacional-de-Filosofia.jpg)
+
 * [[El hombre y la sociedad se enfrentan con la mas profunda crisis de valores que registra su evolucion]]
 * [[El hombre puede desafiar cualquier mudanza si se halla armado de una solida verdad]]
 * [[Si la crisis medieval condujo al Renacimiento, la de hoy, con el hombre mas libre y la conciencia mas capaz, puede llevar a un renacer mas esplendoroso]]
