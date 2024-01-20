@@ -6,7 +6,7 @@ Los [griegos de Socrates](https://github.com/agrafos-leen-a-peron/filosofia-pero
 
 Los pueblos se enfrentan a hechos que no es sencillo asimilar. Se ha convencido al hombre de la conveniencia de pasar sin pasos intermedios de un idealismo riguroso a un materialismo utilitario; del dogma a la opinion; de la obediencia a la libertad sin limites.
 
-La libertad, la mayor conquista de la edad moderna, no llego acompañada de un ajuste en sus conclusiones. Es posible que esa victoria se haya alcanzado de una manera un poco improvisada, porque nunca es facil imponer orden en la tropa que se apodera de una ciudad despues de un asedio largo.
+La libertad, la mayor conquista de la edad moderna, no llego acompañada de un reacomodamiento de sus conclusiones. Es posible que esa victoria se haya alcanzado de una manera un poco improvisada, porque nunca es facil imponer orden en la tropa que se apodera de una ciudad despues de un asedio largo.
 
 La era del materialismo practico, por otro lado, se corresponde con un gigantesco progreso economico. Una de sus caracteristicas fue la de reducir el alcance de las preguntas del hombre. Su personalidad no se mide de la misma manera a la sombra de un arbol que junto al ruido estruendoso de una maquina. Tenemos que preguntarnos si, cuando llegan cambios radicales en la vida moderna, se hicieron los ajustes que equilibren al hombre conmovido por la transicion a la vida en comunidad.
 
