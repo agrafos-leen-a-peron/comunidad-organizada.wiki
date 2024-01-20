@@ -1,5 +1,5 @@
 En 1947 la Universidad Nacional de Cuyo convoca al Primer Congreso Nacional de Filosofia a realizarse en Mendoza en 1949 [^1].
-Peron, que tenia un [[interes notable en la filosofia|Peron-y-la-filosofia]], decreto la nacionalizacion de ese Congreso, dejando asi plasmado su deseo de integrar a la filosofia en su vision politica.
+Peron, que tenia un [[interes notable en la filosofia|[Peron-y-la-filosofia](https://github.com/agrafos-leen-a-peron/filosofia-peronista/wiki/Peron-y-la-filosofia)]], decreto la nacionalizacion de ese Congreso, dejando asi plasmado su deseo de integrar a la filosofia en su vision politica.
 
 ![](https://github.com/agrafos-leen-a-peron/comunidad-organizada/blob/main/1949-04-09-Mendoza-Primer-Congreso-Nacional-de-Filosofia.jpg)
 
