@@ -2,7 +2,7 @@
 
 Las preguntas trascendentes de la filosofia aun no han sido respondidas, tal vez porque cada generacion tiene sus propias preguntas. Aunque tambien es posible que las preguntas sean las mismas para todas las generaciones.
 
-Los [griegos de Socrates](https://github.com/agrafos-leen-a-peron/filosofia-peronista/wiki/Los-filosofos-socraticos) se planteaban grandes preguntas: el ser, el principio, la virtud, la belleza, la finalidad, y trataron de formular sus tablas de Moral y sus principios de Etica. No es correcto dar por respondidas estas preguntas para que el hombre, que ignora estas antiguas preguntas, se distraiga con otras nuevas o [sofismas](https://github.com/agrafos-leen-a-peron/filosofia-peronista/wiki/Los-sofistas). El hombre esta hoy tan necesitado de una explicacion como los hombres de la epoca de Socrates.
+Los [griegos de Socrates](https://github.com/agrafos-leen-a-peron/filosofia-peronista/wiki/Los-filosofos-socraticos) se planteaban grandes preguntas: el ser, el principio, la virtud, la belleza, la finalidad, y trataron de formular sus tablas de Moral y sus principios de Etica. No es correcto dar por respondidas estas preguntas para que el hombre, que ignora estas antiguas preguntas, se distraiga con otras nuevas o [sofismas](https://github.com/agrafos-leen-a-peron/filosofia-peronista/wiki/Los-sofistas). El hombre esta hoy tan necesitado de una explicacion como los de la epoca de Socrates.
 
 Los pueblos se enfrentan a hechos que no es sencillo asimilar. Se ha convencido al hombre de la conveniencia de pasar sin pasos intermedios de un idealismo riguroso a un materialismo utilitario; de la fe a la opinion; de la obediencia a la libertad sin limites.
 
