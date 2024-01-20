@@ -1,4 +1,4 @@
-[[< Capitulo Anterior|La-comunidad-organizada]]
+[[La comunidad organizada]]
 
 Estamos viviendo un momento crucial; lo que suceda en el futuro dependera de lo que esta sucediendo en este momento.
 El pensamiento y la accion tienen que estar coordinados ahora que la humanidad y el hombre se enfrentan con la crisis de valores mas profunda de toda su historia. Distintos congresos de filosofia celebrados recientemente lo demuestran.
