@@ -16,4 +16,4 @@ En esta situacion la filosofia recupera el sentido de sus origenes. Como mision 
 
 Desde ese lugar elevado, donde brillan los temas que toca la filosofia, bajan las normas que articulan a la sociedad y corrigen sus desviaciones.
 
-[[Capitulo Siguiente >|]]
+[[Capitulo Siguiente >|Si-la-crisis-medieval-condujo-al-Renacimiento,-la-de-hoy,-con-el-hombre-mas-libre-y-la-conciencia-mas-capaz,-puede-llevar-a-un-renacer-mas-esplendoroso]]
