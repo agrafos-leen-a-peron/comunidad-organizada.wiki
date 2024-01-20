@@ -1,1 +1,1 @@
-.
+[[< Capitulo Anterior|El-hombre-puede-desafiar-cualquier-mudanza-si-se-halla-armado-de-una-solida-verdad]]
