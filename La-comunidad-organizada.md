@@ -21,4 +21,4 @@ Durante la sesion de clausura del Congreso Peron pronuncio [un discurso](https:/
 * [[Revision de las jerarquias]]
 * [[Espiritu y materia dos polos de la filosofia]]
 
-[^1]: David Astrada busca y logra posponer por un año la fecha prevista para la realizacion del Congreso, segun comenta Daniel Berisso en [su ensayo publicado en la pagina de la Revista Movimiento](https://web.archive.org/web/20230925154044/https://revistamovimiento.com/ensayo/comunidad-organizada-el-secreto-encanto-de-la-sintesis/) tomando como referencia al libro [Carlos Astrada. La filosofia Argentina](https://philpapers.org/rec/DAVCAL) de Guillermo David.
+[^1]: David Astrada logra posponer por un año la fecha prevista para la realizacion del Congreso, segun comenta Daniel Berisso en [su ensayo publicado en la pagina de la Revista Movimiento](https://web.archive.org/web/20230925154044/https://revistamovimiento.com/ensayo/comunidad-organizada-el-secreto-encanto-de-la-sintesis/) tomando como referencia al libro [Carlos Astrada. La filosofia Argentina](https://philpapers.org/rec/DAVCAL) de Guillermo David.
