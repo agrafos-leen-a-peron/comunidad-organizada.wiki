@@ -1,11 +1,11 @@
-En 1947 la Universidad Nacional de Cuyo convoca al Primer Congreso Nacional de Filosofia a realizarse en Mendoza en 1949 [^1].
-Peron, que tenia un [interes notable en la filosofia](https://github.com/agrafos-leen-a-peron/filosofia-peronista/wiki/Peron-y-la-filosofia), decreto la nacionalizacion de ese Congreso, dejando asi plasmado su deseo de integrar a la filosofia en su vision politica.
+En 1947 la Universidad Nacional de Cuyo convoca al Primer Congreso Nacional de Filosofia que se realiza finalmente en Mendoza en 1949 [^1].
+Peron, que tenia un [interes notable en la filosofia](https://github.com/agrafos-leen-a-peron/filosofia-peronista/wiki/Peron-y-la-filosofia), decreto la nacionalizacion de ese Congreso, dejando asi plasmado su deseo de visibilizar la relacion de su vision politica con la filosofia.
 
 ![](https://github.com/agrafos-leen-a-peron/comunidad-organizada/blob/main/1949-04-09-Mendoza-Primer-Congreso-Nacional-de-Filosofia.jpg)
 
-Durante la sesion de clausura del Congreso Peron pronuncio [un discurso](https://www.youtube.com/watch?v=gf0BrjyT4Dg) (en realidad Peron leyo solamente los capitulos XVII a XXII, los 16 cp) cuyo texto fue publicado luego en forma de [libro con el titulo "La comunidad organizada"](https://web.archive.org/web/20190709150949/http://jdperon.gov.ar/institucional/cuadernos/Cuadernillo6.pdf) que desarrollamos en esta wiki reformulandolo en un lenguage llano y simple.
+Durante la sesion de clausura del Congreso Peron pronuncio [un discurso](https://www.youtube.com/watch?v=gf0BrjyT4Dg) cuyo texto fue incluido en las Actas del Congreso de Filosofia, editadas en 3 tomos a partir de 1950. En la edicion de las Actas se amplia el texto que, si bien en esta edicion todavia no estaba dividida en capitulos, pasa a incluir lo que hoy conocemos como los capitulos 1 al 16, quedando al final el texto del discurso como lo que despues serian los capitulos 17 a 22.
 
-[Esta detras de este texto la mano del sacerdote jesuita Hernan Benitez? La del filosofo Carlos Astrada? La de Nimio de Anquim? La de todos ellos? Alguna mano u otras anonimas?](https://web.archive.org/web/20190801000000*/http://www.bcnbib.gob.ar/uploads/Peron.-Modelo-argentino-para-el-proyecto-nacional.pdf)
+El texto empieza a [publicarse oficialmente](https://web.archive.org/web/20190709150949/http://jdperon.gov.ar/institucional/cuadernos/Cuadernillo6.pdf)  a partir de 1952, ahora segmentado en 22 capitulos, con la particularidad de que estas nuevas ediciones omiten ciertos parrafos introductorios que, en cambio, si aparecen en el texto de las Actas. La primera vez que estos parrafos introductorios aparecen en una edicion es en la coleccion *Obras Fundamentales* de Adrifer Libros del año 2001.
 
 * [[El hombre y la sociedad se enfrentan con la mas profunda crisis de valores que registra su evolucion]]
 * [[El hombre puede desafiar cualquier mudanza si se halla armado de una solida verdad]]
