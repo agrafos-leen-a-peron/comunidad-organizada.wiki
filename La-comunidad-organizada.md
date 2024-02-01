@@ -3,7 +3,7 @@ Peron, que tenia un [interes notable en la filosofia](https://github.com/agrafos
 
 ![](https://github.com/agrafos-leen-a-peron/comunidad-organizada/blob/main/1949-04-09-Mendoza-Primer-Congreso-Nacional-de-Filosofia.jpg)
 
-Durante la sesion de clausura del Congreso Peron pronuncio [un discurso](https://www.youtube.com/watch?v=gf0BrjyT4Dg) cuyo texto fue publicado luego en forma de [libro con el titulo "La comunidad organizada"](https://web.archive.org/web/20190709150949/http://jdperon.gov.ar/institucional/cuadernos/Cuadernillo6.pdf) que desarrollamos en esta wiki reformulandolo en un lenguage llano y simple.
+Durante la sesion de clausura del Congreso Peron pronuncio [un discurso](https://www.youtube.com/watch?v=gf0BrjyT4Dg) (en realidad Peron leyo solamente los capitulos XVII a XXII, los 16 cp) cuyo texto fue publicado luego en forma de [libro con el titulo "La comunidad organizada"](https://web.archive.org/web/20190709150949/http://jdperon.gov.ar/institucional/cuadernos/Cuadernillo6.pdf) que desarrollamos en esta wiki reformulandolo en un lenguage llano y simple.
 
 [Esta detras de este texto la mano del sacerdote jesuita Hernan Benitez? La del filosofo Carlos Astrada? La de Nimio de Anquim? La de todos ellos? Alguna mano u otras anonimas?](https://web.archive.org/web/20190801000000*/http://www.bcnbib.gob.ar/uploads/Peron.-Modelo-argentino-para-el-proyecto-nacional.pdf)
 
